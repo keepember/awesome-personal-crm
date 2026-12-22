@@ -22,6 +22,7 @@ Personal CRM tools help individuals keep useful relationship context without tre
 - [HiHello](https://www.hihello.com/features/business-contact-manager) - **Proprietary.** Digital business card and contact management product with notes, tags, scanning, and team address book features.
 - [Mesh](https://me.sh/) - **Proprietary.** Relationship and contact network, formerly Clay, that consolidates people data, updates, notes, and reminders.
 - [Monica](https://www.monicahq.com/) - **Open source.** Personal relationship manager for recording people, interactions, reminders, and life details, available as hosted software or for self-hosting.
+- [Nettie](https://nettie.ieverse.ai/) - **Proprietary.** Personal network map that records how you know each person and who they know, with a status, memo, and timeline per person.
 - [peopleOS](https://github.com/djaiss/peopleOS) - **Open source.** Self-hostable personal CRM for keeping structured information about people and relationships.
 - [PingCRM](https://github.com/sneg55/pingcrm) - **Open source.** Self-hostable personal networking CRM with contact organization and relationship management features.
 - [UpHabit](https://uphabit.com/) - **Proprietary.** Personal CRM for maintaining business relationships through contact aggregation, notes, tags, and follow-up reminders.
